@@ -11,7 +11,9 @@ Python has its "eggs" and Ruby has its "gems". Clojure uses the same boring "jar
 [Who is using Rust](https://www.rust-lang.org/en-US/friends.html)
 [Learn Rust](https://news.ycombinator.com/item?id=24527219)
 
-[Flattening Rust's LEarning curve](https://corrode.dev/blog/flattening-rusts-learning-curve/)
+[Flattening Rust's Learning curve](https://corrode.dev/blog/flattening-rusts-learning-curve/)
+
+[Jiff](https://burntsushi.net/jiff/) - a datetime library for Rust
 
 [Rust is a scalable language](https://matklad.github.io/2023/03/28/rust-is-a-scalable-language.html)
 
