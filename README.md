@@ -104,6 +104,7 @@ Python has its "eggs" and Ruby has its "gems". Clojure uses the same boring "jar
 
 [Rust is a disappointment](https://bykozy.me/blog/rust-is-a-disappointment/)
 [11 yr old bug](https://github.com/rust-lang/rust/issues/164250)
+[Parallel Git Workforce](https://github.com/gitkb/meta)
 
 
 [CONST generics](https://nora.codes/post/its-time-to-get-hyped-about-const-generics-in-rust/)
