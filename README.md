@@ -63,6 +63,7 @@ Python has its "eggs" and Ruby has its "gems". Clojure uses the same boring "jar
 * [Limbo](https://turso.tech/blog/introducing-limbo-a-complete-rewrite-of-sqlite-in-rust) - A complete rewrite of SQLite in Rust
 * [Piston, a modular open source game engine](http://www.piston.rs/)
 * [RG3D](https://github.com/mrDIMAS/rg3d) - 3D game engine & scene editor
+* [Olo-desctop](https://olo-desktop.com/) - A Linux desktop in the spirit of BeOS
 * [Zinc, an experimental RTOS for ARM](http://zinc.rs/)
 * [wtftw, a tiling window manager](https://github.com/Kintaro/wtftw)
 * [Redox: A Rust Operating System](https://www.redox-os.org); Github [code](https://github.com/redox-os/redox)
