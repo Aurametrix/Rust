@@ -271,6 +271,7 @@ add $STANDALONE_NDK/bin to $PATH.
 + [Firenook](https://firenook.dev/) - Firebase emulators in Rust
 + [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/)
 + [EXACT](https://github.com/expo/exact) - Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them.
++ [2027](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
 
 
 
